@@ -15,7 +15,7 @@ May add *make* for auto-installation soon.
 
 ## Classes hierarchy
 * noise_source (anything to be used with other noise classes must derive from it)
-  * noise (generates square, 2D noise)
+  * [noise](https://github.com/Chlorek/tardis/wiki/class-noise) (generates square, 2D noise)
     * smooth_noise (smoothes output of plain noise)
   * noise_combiner (stores informations about combined noises; result of operations on noise_source objects)
   * noise_atlas (assigns noises to values from output of another noise; can be used to make biomes)
@@ -25,7 +25,7 @@ May add *make* for auto-installation soon.
 ## How-to's
 Visit pages of classes from hierarchy above for full descriptions and examples.  
 To quickly get an idea of how things work it is suggested to read those pages and in that particular order:
-1. noise
+1. [noise](https://github.com/Chlorek/tardis/wiki/class-noise)
 2. smooth_noise
 3. noise_combiner
 4. noise_atlas
